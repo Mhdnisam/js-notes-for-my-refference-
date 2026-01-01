@@ -1,0 +1,28 @@
+#box{
+    height:100px;
+    width: 100px;
+    background-color: blue;
+    color: white;
+}
+.content{
+    color: red;
+}
+.newContent{
+    background-color: violet;
+}
+
+.divEvent{
+    background-color: red;
+    height: 100px;
+    width: 100px;
+}
+
+.dark {
+    background-color: black;
+    color: white;
+    transition: 0.3s;
+}
+.light{
+    background-color: white;
+    color: black;
+}

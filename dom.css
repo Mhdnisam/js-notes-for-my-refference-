@@ -1,0 +1,23 @@
+#heading{
+    color: blue;
+    background-color: red;
+}
+body{
+    background-color: yellow;
+}
+.line {
+    color:rgb(255, 4, 4);
+    background-color: aqua;
+}
+.hidden{
+    visibility: hidden;
+}
+.box{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    margin: 5px;
+    text-align: center;
+    background-color: red;
+}
+
